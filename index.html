@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9b78bd">
+  <meta name="description" content="یک دنیای کوچک و پر از عشق، مخصوص رومینا.">
+  <title>Romina ♡ Let Me Love You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/lavender-puppies.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <div class="ambient-hearts" aria-hidden="true">
+    <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="صفحه اول">
+      <span class="brand-mark">♥</span><span>FOR ROMINA</span>
+    </a>
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <a href="#home">خانه</a>
+      <a href="#letter">نامه من</a>
+      <a href="#surprises">غافلگیری</a>
+      <a href="#poems">شعرها</a>
+    </nav>
+    <button class="theme-toggle" id="nightModeToggle" type="button" aria-pressed="false" title="روشن یا خاموش کردن حالت شب">
+      <span class="theme-toggle-icon" aria-hidden="true">☾</span><span id="nightModeLabel">حالت شب</span>
+    </button>
+    <div class="music-widget">
+      <button class="music-button" id="musicToggle" type="button" aria-expanded="false" aria-controls="musicPanel">
+        <span class="music-icon" aria-hidden="true">♫</span>
+        <span class="music-label">YOUR MUSIC</span>
+        <span class="music-dot" aria-hidden="true"></span>
+      </button>
+      <div class="music-panel" id="musicPanel" hidden>
+        <div class="music-panel-heading">
+          <div>
+            <strong>YOUR LOVE SONG</strong>
+            <span>آهنگ دلخواهت را انتخاب کن ♡</span>
+          </div>
+          <button class="music-panel-close" id="closeMusic" type="button" aria-label="بستن پخش‌کننده">×</button>
+        </div>
+        <audio id="backgroundMusic" preload="none" loop></audio>
+        <div class="music-file-name" id="musicFileName">هنوز آهنگی انتخاب نشده</div>
+        <div class="music-controls">
+          <button class="audio-action primary-audio" id="playMusic" type="button">▶ پخش</button>
+          <button class="audio-action" id="pauseMusic" type="button">Ⅱ توقف</button>
+        </div>
+        <label class="volume-row" for="musicVolume"><span>میزان صدا</span><input id="musicVolume" type="range" min="0" max="1" step="0.05" value="0.75"></label>
+        <label class="choose-audio" for="audioFile">♪ انتخاب آهنگ از کامپیوتر</label>
+        <input id="audioFile" class="visually-hidden" type="file" accept="audio/*">
+        <p class="music-status" id="musicStatus" aria-live="polite">اول آهنگ موردعلاقه‌ات را انتخاب کن؛ بعد دکمه پخش را بزن.</p>
+        <p class="music-footnote">برای اینکه آهنگ برای همه بازدیدکنندگان سایت پخش شود، فایل مجاز آن را در پوشه assets قرار بده.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span>✧</span> A LITTLE UNIVERSE MADE JUST FOR YOU <span>✧</span></p>
+        <h1>Romina,<br><em>let me love you</em><span class="title-heart">♡</span></h1>
+        <div class="hero-divider"><span></span><b>♥</b><span></span></div>
+        <p class="hero-subtitle" dir="rtl">این صفحه، گوشه‌ای از قلب منه؛<br class="desktop-break"> جایی که هر گوشه‌اش، با یاد تو روشنه.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#letter">نامه‌ات را بخوان <span>♡</span></a>
+          <a class="button button-glass" href="#surprise">یه سورپرایز داری <span>✧</span></a>
+        </div>
+        <div class="scroll-cue"><span></span> کمی پایین‌تر، یک دنیا عشق منتظرته</div>
+      </div>
+      <div class="hero-caption"><span>ساخته‌شده از لحظه‌های کوچک</span><b>♡</b><span>و احساسی بزرگ</span></div>
+      <div class="hero-corner corner-left">✿</div><div class="hero-corner corner-right">✿</div>
+    </section>
+
+    <section class="section-shell letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">A LETTER FROM MY HEART</p>
+        <h2>A Letter For You</h2>
+        <p>بعضی حرف‌ها آن‌قدر قشنگ‌اند که دلم می‌خواهد روی کاغذ بمانند.</p>
+      </div>
+      <div class="letter-layout">
+        <button class="envelope-button" id="openLetter" type="button" aria-haspopup="dialog" aria-controls="letterDialog">
+          <span class="envelope-glow" aria-hidden="true"></span>
+          <span class="envelope">
+            <span class="envelope-paper"><span>برای رومینای<br>عزیزم</span></span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-fold"></span>
+            <span class="wax-seal">♡</span>
+          </span>
+          <span class="envelope-label">برای خواندن نامه لمس کن <b>♡</b></span>
+        </button>
+        <div class="letter-aside">
+          <span class="aside-ornament">❧</span>
+          <h3>A Few Words From My Heart</h3>
+          <p>این نامه فقط می‌خواهد یادت بیندازد که لبخندت، حضورت و حتی ساده‌ترین لحظه‌های بودنت چقدر برای من باارزش‌اند.</p>
+          <button class="text-link" id="openLetterText" type="button">باز کردن نامه <span>↗</span></button>
+          <div class="signature">با تمام عشق من <span>♥</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell surprise-section" id="surprise">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+        <h2>Three Taps, One Big Love</h2>
+        <p>یه آرزو کن و سه بار روی جعبه ضربه بزن…</p>
+      </div>
+      <div class="gift-area" id="giftArea">
+        <div class="gift-halo" aria-hidden="true"></div>
+        <div class="gift-sparkles" aria-hidden="true">✦　♡　✧　♡　✦</div>
+        <button class="gift-button" id="giftButton" type="button" aria-label="برای باز کردن جعبه سه بار ضربه بزن" aria-describedby="giftHelp">
+          <span class="gift-tap-count" id="tapCount">۰ از ۳</span>
+          <span class="gift-box" id="giftBox" aria-hidden="true">
+            <span class="gift-lid"><span class="gift-bow"></span></span>
+            <span class="gift-body"><span class="gift-ribbon"></span><span class="gift-heart">♥</span></span>
+          </span>
+          <span class="gift-instruction" id="giftInstruction">سه بار منو لمس کن <span>♡</span></span>
+        </button>
+        <p class="gift-help" id="giftHelp" aria-live="polite">هر ضربه، جعبه رو به باز شدن نزدیک‌تر می‌کنه</p>
+        <div class="love-reveal" id="loveReveal" aria-live="polite" hidden>
+          <p class="reveal-kicker">یه راز کوچولو داخل این جعبه بود…</p>
+          <div class="reveal-title">I LOVE YOU</div>
+          <p class="reveal-name">رومینا، بیشتر از چیزی که کلمات بتوانند بگویند <span>♡</span></p>
+          <span class="reveal-flower">✿</span>
+        </div>
+        <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="section-shell hidden-surprises-section" id="surprises">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE SECRETS WAITING FOR YOU</p>
+        <h2>Hidden Surprises</h2>
+        <p>چهار سوپرایز کوچولو اینجا منتظر کشف شدن‌اند؛ هر کدام را لمس کن تا راز خودش را نشانت بدهد.</p>
+      </div>
+      <div class="surprise-grid">
+        <article class="surprise-card mystery-card" data-surprise-card="gift">
+          <span class="surprise-card-number">01</span>
+          <h3>Mystery Gift</h3>
+          <p class="surprise-card-intro">یه کادوی کوچولو فقط برای تو</p>
+          <button class="mystery-gift-button" id="mysteryGiftButton" type="button" aria-label="باز کردن کادوی مرموز">
+            <span class="mystery-gift-glow" aria-hidden="true"></span>
+            <span class="mystery-gift-stage" aria-hidden="true">
+              <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+              <img class="surprise-art mystery-gift-art" src="assets/gift-art.png" alt="جعبه هدیه بنفش و درخشان با روبان و قلب">
+              <span class="art-sparkle sparkle-a">✦</span><span class="art-sparkle sparkle-b">✧</span><span class="art-sparkle sparkle-c">♡</span>
+            </span>
+            <span class="mystery-gift-action" id="mysteryGiftAction">کادو رو باز کن ♡</span>
+          </button>
+          <div class="surprise-reveal gift-note-reveal" id="mysteryGiftMessage" hidden>
+            <span class="note-sparkle">✧</span>
+            <p>بزرگ‌ترین هدیه‌ای که از زندگی گرفتم، آشنایی با تو بود.</p>
+            <span class="note-heart">♥</span>
+          </div>
+        </article>
+
+        <article class="surprise-card bottle-card" data-surprise-card="bottle">
+          <span class="surprise-card-number">02</span>
+          <h3>Message in a Bottle</h3>
+          <p class="surprise-card-intro">یه پیام کوچیک از ته قلبم</p>
+          <button class="bottle-button" id="bottleButton" type="button" aria-label="باز کردن بطری و خواندن پیام">
+            <span class="bottle-scene" aria-hidden="true">
+              <span class="bottle-aura"></span>
+              <img class="surprise-art bottle-art" src="assets/bottle-art.png" alt="بطری شیشه‌ای جادویی با نامه‌ای درون آن">
+              <span class="bottle-emerging-letter"><span>♡</span></span>
+              <span class="art-sparkle sparkle-a">✧</span><span class="art-sparkle sparkle-b">✦</span>
+            </span>
+            <span class="bottle-action" id="bottleAction">بطری رو باز کن</span>
+          </button>
+          <div class="surprise-reveal bottle-note-reveal" id="bottleMessage" hidden>
+            <span class="note-sparkle">✧</span>
+            <p>اگه هزار بار دیگه هم به دنیا بیام، باز هم دلم می‌خواد پیدات کنم.</p>
+            <span class="note-heart">♥</span>
+          </div>
+        </article>
+
+        <article class="surprise-card flower-card" data-surprise-card="flower">
+          <span class="surprise-card-number">03</span>
+          <h3>A Flower For You</h3>
+          <p class="surprise-card-intro">یه گل که با لمس تو شکوفه می‌ده</p>
+          <button class="flower-button" id="flowerButton" type="button" aria-label="شکوفا کردن گل">
+            <span class="flower-scene" aria-hidden="true">
+              <span class="flower-aura"></span>
+              <img class="surprise-art flower-art" src="assets/flower-art.png" alt="گل رز یاسی درخشان زیر گنبد شیشه‌ای">
+              <span class="flower-petal-sparkles">✧　✦　♡</span>
+            </span>
+            <span class="flower-action" id="flowerAction">گل رو شکوفا کن</span>
+          </button>
+          <div class="surprise-reveal flower-note-reveal" id="flowerMessage" hidden>
+            <span class="note-sparkle">✧</span>
+            <p>این گل شاید پژمرده بشه، ولی احساسی که به تو دارم نه.</p>
+            <span class="note-heart">♥</span>
+          </div>
+        </article>
+
+        <article class="surprise-card scratch-card-wrap" data-surprise-card="scratch">
+          <span class="surprise-card-number">04</span>
+          <h3>Scratch My Heart</h3>
+          <p class="surprise-card-intro">با انگشت یا موس روی کارت بکش تا پیام پنهان رو ببینی</p>
+          <div class="scratch-card" id="scratchCard">
+            <div class="scratch-message" id="scratchMessage">
+              <span class="scratch-message-crown" aria-hidden="true">♛</span>
+              <span class="scratch-message-heart">♡</span>
+              <strong>یه راز برای تو</strong>
+              <p>تو یکی از قشنگ‌ترین اتفاق‌های زندگی منی.</p>
+              <span class="scratch-message-footer">فقط برای رومینا · با عشق</span>
+            </div>
+            <canvas class="scratch-canvas" id="scratchCanvas" aria-label="برای آشکار شدن پیام، سطح کارت را با انگشت یا موس پاک کن"></canvas>
+            <div class="scratch-fallback" id="scratchFallback" hidden>
+              <button type="button" id="scratchFallbackButton">برای دیدن پیام لمس کن</button>
+            </div>
+          </div>
+          <p class="scratch-hint" id="scratchHint">آروم روی سطح بنفش بکش ♡</p>
+        </article>
+      </div>
+
+      <div class="surprise-progress" aria-live="polite">
+        <div class="surprise-progress-top"><span>سوپرایزهای کشف‌شده</span><strong id="surpriseProgressCount">۰ از ۴</strong></div>
+        <div class="surprise-progress-track"><span id="surpriseProgressBar"></span></div>
+        <p id="surpriseProgressHint">همه‌ی چهار سوپرایز رو پیدا کن تا آخرین راز باز بشه.</p>
+      </div>
+    </section>
+
+    <section class="section-shell poems-section" id="poems">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW LINES, A THOUSAND FEELINGS</p>
+        <h2>Love Notes For You</h2>
+        <p>سه تکه کوچک از احساسی که گفتنش همیشه آسان نیست.</p>
+      </div>
+      <div class="poem-grid">
+        <article class="poem-card">
+          <span class="poem-number">۰۱</span><span class="poem-heart">♡</span>
+          <h3>My Peace</h3>
+          <p dir="rtl">در شلوغیِ تمامِ این جهان،<br>دلم به نام تو آرام می‌گیرد؛<br>انگار تمام راه‌های دنیا<br>به لبخند تو ختم می‌شوند.</p>
+          <span class="poem-footer">تکه‌ای از قلب من</span>
+        </article>
+        <article class="poem-card poem-card-featured">
+          <span class="poem-number">۰۲</span><span class="poem-heart">♡</span>
+          <h3>Even In The Dark</h3>
+          <p dir="rtl">اگر شب از ستاره خالی شود،<br>اگر ماه راه خانه را گم کند،<br>من باز هم روشنایی را می‌یابم؛<br>وقتی که چشم‌هایت می‌خندند.</p>
+          <span class="poem-footer">زیر آسمان یاسی</span>
+        </article>
+        <article class="poem-card">
+          <span class="poem-number">۰۳</span><span class="poem-heart">♡</span>
+          <h3>Just For You</h3>
+          <p dir="rtl">دوست داشتنت شبیه باران است،<br>آرام و بی‌ادعا می‌بارد؛<br>و هر روز در دل من<br>باغ تازه‌ای به جا می‌گذارد.</p>
+          <span class="poem-footer">برای تو، با عشق</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="finale-unlock-section" id="last-surprise">
+      <div class="finale-lock-icon" id="finaleLockIcon" aria-hidden="true">♡</div>
+      <p class="eyebrow">A SECRET AT THE END</p>
+      <h2>One Last Surprise</h2>
+      <p class="finale-unlock-copy" id="finaleUnlockCopy">چهار سوپرایز بالا رو کشف کن؛ بعد این یکی فقط برای تو باز می‌شه.</p>
+      <button class="button finale-unlock-button" id="finaleButton" type="button" disabled>
+        <span class="finale-button-icon">✧</span> هنوز قفله <span class="finale-button-heart">♡</span>
+      </button>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-star">✧</div>
+      <p class="eyebrow">AND ONE LAST THING…</p>
+      <h2>You Make My World<br><em>More Beautiful.</em></h2>
+      <p class="closing-persian">بودنت، قشنگ‌ترین دلیل لبخند منه.</p>
+      <p class="closing-line">Romina, let me love you. ♡</p>
+      <a href="#home" class="back-top">برگردیم به اول صفحه ↑</a>
+    </section>
+  </main>
+
+  <div class="finale-overlay" id="finaleOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="finaleTitle">
+    <div class="finale-night-sky" aria-hidden="true"></div>
+    <div class="finale-particles" id="finaleParticles" aria-hidden="true"></div>
+    <button class="finale-close" id="closeFinale" type="button" aria-label="بستن سوپرایز نهایی">×</button>
+    <div class="finale-content">
+      <span class="finale-overline">FOR YOU, ROMINA</span>
+      <div class="finale-big-heart" aria-hidden="true">♡</div>
+      <h2 id="finaleTitle">You are my favorite person.</h2>
+      <p>تمام این دنیای کوچیک رو ساختم تا فقط یه چیز رو بهت بگم…</p>
+      <div class="finale-i-love-you">I LOVE YOU</div>
+      <div class="finale-romina">Romina <span>♡</span></div>
+      <small id="finaleMusicHint">با تمام قلبم، همیشه.</small>
+    </div>
+  </div>
+
+  <footer class="site-footer"><span>ساخته‌شده با</span> <b>♥</b> <span>برای رومینا</span><span class="footer-sparkle">✧</span></footer>
+
+  <dialog class="letter-dialog" id="letterDialog" aria-labelledby="letterTitle">
+    <div class="letter-modal-card">
+      <button class="close-dialog" id="closeLetter" type="button" aria-label="بستن نامه">×</button>
+      <div class="letter-modal-top"><span>♡</span><span>MADE WITH LOVE</span><span>♡</span></div>
+      <p class="letter-date">چند خط، از ته قلبم</p>
+      <h2 id="letterTitle">A Letter For You</h2>
+      <div class="letter-copy" dir="rtl" lang="fa">
+        <p class="letter-salutation">رومینای عزیزم،</p>
+        <p>نمی‌دونم چطور باید تمام احساسی را که به تو دارم در چند جمله جا بگم؛ فقط می‌دونم از وقتی وارد دنیای من شدی، بعضی چیزها رنگ دیگه‌ای گرفته‌اند.</p>
+        <p>دوست دارم دلیل لبخندهایت باشم، حتی در روزهایی که هیچ‌چیز طبق خواسته‌ات پیش نمیره. دوست دارم وقتی خسته‌ای، بدونی کسی هست که بدون هیچ بهانه‌ای کنارت می‌مونه.</p>
+        <p>می‌خوام بدونی من همیشه هواتو دارم.</p>
+        <p>نمی‌خوام فقط تو روزهای قشنگ زندگیت پیشت باشم.</p>
+        <p>دلم می‌خواد در روزهای معمولی، وقت‌هایی که خوشحالی یا ناراحتی همیشه کنارت باشم.</p>
+        <p>شاید نتونم دنیا رو برات بی‌نقص کنم، ولی تمام تلاشم رو می‌کنم که دنیا رو برات بهترین جا کنم.</p>
+      </div>
+      <div class="letter-signoff">با تمام عشق من <span>♥</span></div>
+      <p class="letter-beauty-line" dir="rtl" lang="fa">تو زیباترین دختر دنیایی. ♡</p>
+      <div class="letter-bottom-flower">✿</div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
